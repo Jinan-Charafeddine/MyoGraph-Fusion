@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software and the accompanying manuscript when using this research implementation."
+title: "MyoGraph-Fusion: Robust Anatomical Graph Factorization and Adaptive Nonlinear Fusion for Skeletal Muscle MRI Analysis"
+type: software
+authors:
+  - family-names: Charafeddine
+    given-names: Jinan
+    affiliation: "De Vinci Higher Education, De Vinci Research Center"
+    email: jinan.charafeddine@devinci.fr
+  - family-names: Abou Ali
+    given-names: Mohamad
